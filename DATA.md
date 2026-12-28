@@ -8,6 +8,12 @@
 - 生成された住所データ: [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
 - 元データ: アドレス・ベース・レジストリ（デジタル庁）
 
+## 地番データの出典と利用条件
+
+- 出典: [登記所備付地図データ（法務省）](https://www.moj.go.jp/MINJI/minji05_00494)（[G空間情報センター](https://front.geospatial.jp/moj-chizu-xml-readme/) 提供）。
+- 地番マスターおよび地番マスター位置参照は、法務省の登記所備付地図データを参照元にデジタル庁が加工・公開したABRデータである。本リポジトリの配信処理は株式会社Geoloniaの生成処理を用いてABR由来の住所データを再構成する。配信データは法務省等の未加工資料や地図証明書ではない。
+- [ABR利用規約](https://www.digital.go.jp/policies/base_registry_address_tos) 第1.3項により、地番マスター・地番マスター位置参照データには [登記所備付地図データ利用規約](https://www.geospatial.jp/ckan/dataset/houmusyouchizu-riyoukiyaku/resource/47871bf1-4c85-48f7-a8fe-b27c6643c1c5) も適用される。CC BY 4.0の表示だけでこれらの追加条件を置き換えるものではない。再配布・派生利用時は元データの出典と編集・加工の事実および主体を明示し、各利用条件に従うこと。
+
 ## データ特性と既知の欠測
 
 `*-地番.txt` の各行は `prc_num1,prc_num2,prc_num3,lng,lat` で、**`lng`/`lat` は空になり得る**。
